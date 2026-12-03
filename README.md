@@ -59,6 +59,16 @@ flowchart LR
       An old thin client turned into a dart machine. Three cameras score every throw, a touch screen boots straight into the game, and 241 LEDs go wild on every 180.
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📟 <a href="https://github.com/TheMawe/esphome-desk-panels">esphome-desk-panels</a></h4>
+      Two cheap ESP32 touchscreens (5″ and 2.8″) as Home Assistant desk panels. Rooms, lights and sensors defined once in Python, the generator writes the ESPHome + LVGL firmware for both.
+    </td>
+    <td width="50%" valign="top">
+      <h4>⚡ <a href="https://github.com/TheMawe/ha-energy-flow-widget">ha-energy-flow-widget</a></h4>
+      iPhone home screen widget for a balcony solar plant with battery: live power flow between solar, battery, grid, house and rooms, in three sizes.
+    </td>
+  </tr>
 </table>
 
 ### 🤖 How I build
